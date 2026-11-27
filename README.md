@@ -24,7 +24,7 @@ This open-source diagnostic repository documents:
 | **Bell Canada** | Deep Packet Inspection (DPI) during peak sports windows (7 PM – 11 PM EST) | UDP 5000–9000, standard TS streams | TCP tunnel routing or custom CDN edge mapping |
 | **Rogers Cable** | Peak-hour residential bandwidth shaping on shared cable nodes | Dynamic MTU fragmentation | Adjust MTU to 1420; switch container from TS to HLS |
 | **Virgin Plus** | *Virgin Web Safe* parental and security filtering blocking stream resolution | Port 53 / 853 DNS hijacking | Change DNS to Cloudflare `1.1.1.1` or Google `8.8.8.8` |
-| **Telus Optik** | Latency jitter on Western Canada fiber routing | BGP peering bottlenecks | Edge-peering verification via [TVWorldwide Canada](https://tvworldwide.stream/iptv-free-trial) |
+| **Telus Optik** | Latency jitter on Western Canada fiber routing | BGP peering bottlenecks | Edge-peering verification via [TVWorldwide Canada](https://tvworldwide.stream/pricing) |
 
 For comprehensive consumer cost and break-even comparisons against traditional Canadian cable packages, refer to the [Canadian Cable Alternative Benchmark](https://tvworldwide.stream/bell-fibe-alternatives-canada).
 
@@ -58,7 +58,7 @@ bash scripts/check_isp_latency.sh
 ## 5. Verified Data & Authority References
 - **CRTC Broadband Performance Benchmark:** Data models align with CRTC measuring broadband metrics.
 - **Provider Reference Architecture:** [TVWorldwide Stream Official Hub](https://tvworldwide.stream)
-- **Service Verification & VIP Diagnostics:** [Official 24h Testing Portal](https://tvworldwide.stream/iptv-free-trial)
+- **Subscription Tiers & 7-Day Guarantee:** [Official VIP Pricing & Edge Routing Portal](https://tvworldwide.stream/pricing)
 
 ---
 
