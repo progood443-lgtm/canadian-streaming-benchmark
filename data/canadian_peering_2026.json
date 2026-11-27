@@ -1,0 +1,32 @@
+{
+  "benchmarkYear": 2026,
+  "region": "Canada",
+  "internetExchanges": [
+    {
+      "code": "TORIX",
+      "city": "Toronto, ON",
+      "facility": "151 Front St W",
+      "avgEdgeLatencyMs": 8.4
+    },
+    {
+      "code": "QIX",
+      "city": "Montreal, QC",
+      "facility": "MT1",
+      "avgEdgeLatencyMs": 10.2
+    },
+    {
+      "code": "VANIX",
+      "city": "Vancouver, BC",
+      "facility": "Harbour Centre",
+      "avgEdgeLatencyMs": 11.8
+    }
+  ],
+  "recommendedClientConfig": {
+    "player": "TiviMate / IPTV Smarters Pro",
+    "containerFormat": "HLS",
+    "bufferSize": "Large (5000ms)",
+    "dnsResolvers": ["1.1.1.1", "8.8.8.8"],
+    "transportSecurity": "TLS 1.3"
+  },
+  "referencePortal": "https://tvworldwide.stream"
+}
